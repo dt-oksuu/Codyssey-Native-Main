@@ -14,6 +14,7 @@
 | B | GPT 6 | (Sol/Luna, Thinking 여부) | 유료 | 2026-11-30 __:__ | 켬/끔 | 시크릿 모드 |
 | C | Claude Opus 5.5 | (effort 단계) | 유료 | 2026-11-30 __:__ | 켬/끔 | 시크릿 모드 |
 
+> 실행 결과 원문: [Gemini](raw/zero-shot/gemini.md) · [GPT 6](raw/zero-shot/gpt-6.md) · [Claude Opus 5.5](raw/zero-shot/claude-opus-5.5.md)
 > 실행 조건: 세 모델 모두 같은 프롬프트에 공고 3개를 한꺼번에 넣어 실행.
 > 입력 방식: GPT 6은 첨부파일(JD.rtfd.zip), Gemini는 공고 텍스트 파일, Claude는 (기입). 공고 내용은 같음.
 > 관찰: 프롬프트가 공고 1개 기준으로 쓰여 있어 모델마다 처리 방식이 달랐음. Gemini는 "공고 3개가 함께 입력되었다"고 밝힌 뒤, 희망 분야와 가장 가까운 PO 인턴 공고 1개만 골라 분석하고 나머지 2개는 원하면 추가 분석하겠다고 안내함. GPT 6과 Claude는 3개를 모두 분석했고, Claude는 "공고를 하나씩 넣어야 다른 모델과 같은 조건이 된다"고 덧붙임.
