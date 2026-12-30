@@ -1,58 +1,606 @@
-# M2-1 | 산. — 풍경 속으로.
+# M2-1 | 여백 — 풍경 속으로.
 
-## 서비스 정체성
+> **제작 중 (이미지 생성 단계)** · 2026-12-30. 기존 기록의 AI 생성 이미지 5장 및 원문을 보존했고, 아직 확인되지 않은 실제 영상·오디오·편집 결과는 공란으로 두었다. 이 문서는 최종 제출본이 아니다.
 
-- **산.** (온점 포함)
-- 한 줄 소개: 나의 체력과 취향에 맞는 아웃도어 여행 코스를 추천하는 서비스.
-- USP: 관광지가 아닌 트레킹·백패킹·등산 코스 중심 큐레이션.
-- 톤앤매너: 담백함, 자유로움, 웅장함, 절제된 자연주의.
-- 캠페인 목표: 인지. 핵심 메시지: 바라보던 풍경을, 이제 직접 걸어보세요.
+## [서비스 정체성]
+
+**서비스 이름**
+
+여백
+
+**한 줄 소개**
+
+나의 체력과 취향에 맞는 아웃도어 여행 코스를 추천하는 서비스.
+
+**톤앤매너**
+
+담백함, 자유로움, 웅장함, 절제된 자연주의. 절제된 색과 여백, 미술관의 흑백과 돌로미티 자연색을 대비한다. 짧고 과장 없는 문장을 사용한다.
+
+**대상 고객**
+
+트레킹, 백패킹, 등산을 즐기거나 시작하려는 여행자. 자신의 체력과 경험에 맞는 코스를 찾고 싶은 사람.
+
+**USP**
+
+관광지 나열 대신 거리, 고도, 난이도, 일정과 경험에 맞춘 트레킹·백패킹·등산 코스 큐레이션.
+
+**캠페인 목표**
+
+인지(Awareness): 여백이라는 이름과 아웃도어 코스 추천 서비스라는 정체성을 기억하게 한다.
+
+**핵심 메시지**
+
+바라보던 풍경을, 이제 직접 걸어보세요.
+
+**슬로건**
+
+걷는 것이 여행이 되는 순간.
+
+**제작 상태**
+
+사용자 확정: 여백, 돌로미티 레퍼런스, 9:16 세로형, 씬 2부터 하이퍼리얼리즘. 기존 최신 보고서에 기록된 ImageGen 키프레임 5장을 반영했다. 영상·오디오 생성 및 최종 MP4 증빙은 미확인.
+
+## 스토리라인 | 풍경 속으로.
+
+**구조**
+
+기승전결: 그림 감상(기) → 현실로 진입(승) → 직접 걷는 경험(전) → 브랜드 기억(결). 관람에서 체험으로 전환되는 광고.
+
+**씬 1 · 0.0–2.0초**
+
+미술관 관람객이 돌로미티 흑백 수묵화를 바라본다. 카메라가 그림으로 접근한다.
+
+**씬 2 · 2.0–4.5초**
+
+그림과 동일한 산 능선이 현실의 풍경으로 전환된다. 첫 0.5초 이내 전환을 완료하고 이후 사진 같은 자연 풍경을 유지한다.
+
+**씬 3 · 4.5–6.5초**
+
+가상의 동일 관람객이 트레커가 되어 실제처럼 보이는 산길을 걷는다.
+
+**씬 4 · 6.5–10.0초**
+
+웅장한 산맥과 작은 인물 위에 여백 / 걷는 것이 여행이 되는 순간. / 트레킹·백패킹·등산 코스 추천을 노출한다.
+
+**제외 장면 및 기준**
+
+예약, 회원가입, 상세 기능 화면, 여러 관광지는 배제한다. 10초로 제한된 시간에 감정적 전환과 브랜드 기억을 우선한다. 아직 구현하지 않은 웹 UI를 실제 기능처럼 보여주지 않는다.
+
+**레퍼런스 출처**
+
+사용자가 제공한 돌로미티 사진 2장(구도 및 자연 특징 참고용). 직접 촬영 원본의 영상 삽입 및 유료 스톡은 사용하지 않는 계획이다.
+
+## [씬 1]
+
+**1. 씬 번호**
+
+1
+
+**2. 씬 길이**
+
+0.0–2.0초 (2초)
+
+**3. 목표 메시지**
+
+바라보던 풍경
+
+**4. 화면 구성**
+
+높은 미술관 벽, 대형 액자, 돌로미티 흑백 수묵화, 관람객 뒷모습. 줌인.
+
+**5. 내레이션**
+
+없음(기획).
+
+**6. 사용 도구**
+
+ChatGPT·ImageGen(실제 사용 기록), Runway·Sound(예정)
+
+**7. 사용 목적**
+
+ChatGPT: 카피·화면 구성. ImageGen: 회화와 인물 구도. Runway: 카메라 접근 모션. Sound: 조용한 전시장 룸톤과 발걸음.
+
+**8. [이미지 생성] 실제 입력 프롬프트 원문**
+
+Create an ultra-photorealistic cinematic establishing shot for a vertical 9:16 film. In a silent minimalist fine art museum with high ivory plaster walls, a single very large tall framed ink-wash landscape shown in the supplied reference hangs centrally at eye level. The actual artwork within the frame must be EXACTLY the supplied ink-wash composition, not a newly invented mountain scene (same distinct summit, ridge, and path). Simple thin natural dark wooden frame; no other art. From behind, a single anonymous fictional East Asian woman with short dark straight hair, olive green windbreaker, charcoal trousers and dark brown trekking shoes quietly stands a few steps in front of the painting, centered low in the lower third, small compared to the huge artwork, facing the painting. Camera straight-on, symmetrical eye level, wide establishing composition, upper third spacious gallery wall, fine soft diffuse natural museum lighting, realistic shadows, polished grey concrete floor, subtle film grain. No text, no logo, no signage, no watermark, no room clutter. Framed artwork fully within frame, ready to dolly toward it. Vertical 9:16.
+
+**[영상 생성] 입력 프롬프트 초안**
+
+Slow continuous push-in from behind the visitor toward the center of the painting, no abrupt cut, keep mountain composition stable.
+
+**[오디오 생성] 공통 프롬프트 구간**
+
+0–2초: 전시장 룸톤, 발걸음. 전체 원문은 ‘오디오·통합 설계’ 참조.
+
+**9. 실제 출력 결과 요약**
+
+수묵화와 단발머리, 올리브색 재킷의 인물 생성.
+
+**10. 실제 생성 결과 파일명/링크**
+
+scene01_gallery_v01.png (941×1672)
+
+**예정 파일명(영상·오디오)**
+
+scene01_video_v01.mp4 / audio_mix_v01.wav (공통)
+
+**소재 출처**
+
+ImageGen 생성 기록: 기존 최신 PDF. 사용자 제공 돌로미티 사진을 레퍼런스로 사용. PNG 원본은 기존 별도 제공 ZIP(산_영상생성_키프레임.zip), 현재 GitHub 폴더에 미포함.
+
+**실제 영상 입력 프롬프트 및 생성 결과/파일명**
+
+　
+
+**실제 오디오 결과/파일명**
+
+　
+
+## [씬 2]
+
+**1. 씬 번호**
+
+2
+
+**2. 씬 길이**
+
+2.0–4.5초 (2.5초)
+
+**3. 목표 메시지**
+
+풍경이 현실로 바뀐다
+
+**4. 화면 구성**
+
+액자가 사라지고 산 능선 구도 유지. 먹과 종이 질감이 실제 암석·초원·하늘로 변함. 0.5초 후 완전한 현실 풍경.
+
+**5. 내레이션**
+
+없음(기획).
+
+**6. 사용 도구**
+
+ChatGPT·ImageGen(실제 사용 기록), Runway·Sound(예정)
+
+**7. 사용 목적**
+
+ChatGPT: 전환 조건 설계. ImageGen: 현실화 종료 프레임. Runway: 시작·종료 이미지의 형태를 유지한 영상 전환. Sound: 실외 바람으로 전환.
+
+**8. [이미지 생성] 실제 입력 프롬프트 원문**
+
+Transform the attached photograph into an authentic monochrome East Asian ink-wash landscape painting (Korean sumi ink aesthetic), as if hand painted using black ink on subtle ivory rice paper. Preserve EXACT pixel-aligned composition and silhouettes: do not move the peak, mountain ridge, winding path, horizon or viewpoint, no crop, same vertical 9:16 dimensions and proportions. Render the limestone striations with fine varying black brushwork, grassy slopes and trail as grey wash and restrained white negative space; sky pale paper with light ink mist. The entire frame is only the painting, edge-to-edge, no physical picture frame, no signature, no characters, no text, no logos, no red stamp, no color, no gold or fantasy elements. Highly refined gallery artwork. It must be clearly recognizable as the exact same scene so it can transition seamlessly into the source photograph.
+
+**[영상 생성] 입력 프롬프트 초안**
+
+Begin with close-up monochrome ink painting. Push through the painting, complete conversion to hyperrealistic real landscape within 0.5 seconds. Preserve exact mountain silhouette, perspective, and composition. Remaining footage: authentic outdoor documentary, realistic rock and grass, no paper, ink, fantasy or glow.
+
+**[오디오 생성] 공통 프롬프트 구간**
+
+2–4.5초: 고산 초원 바람 소리. 전체 원문은 ‘오디오·통합 설계’ 참조.
+
+**9. 실제 출력 결과 요약**
+
+실사 풍경의 능선 및 길 구도를 유지한 흑백 수묵화. 구름과 질감은 일부 달라짐.
+
+**10. 실제 생성 결과 파일명/링크**
+
+scene02_ink_v01.png (941×1672)
+
+**예정 파일명(영상·오디오)**
+
+scene02_video_v01.mp4 / audio_mix_v01.wav (공통)
+
+**소재 출처**
+
+ImageGen 생성 기록: 기존 최신 PDF. 사용자 제공 돌로미티 사진을 레퍼런스로 사용. PNG 원본은 기존 별도 제공 ZIP(산_영상생성_키프레임.zip), 현재 GitHub 폴더에 미포함.
+
+**실제 영상 입력 프롬프트 및 생성 결과/파일명**
+
+　
+
+**실제 오디오 결과/파일명**
+
+　
+
+## [씬 2] 실사 종료 프레임
+
+**씬 번호 및 길이**
+
+씬 2 (2–4.5초) 종료 키프레임
+
+**목표 메시지**
+
+그림 속의 산이 현실이 된다.
+
+**화면 구성**
+
+실제처럼 보이는 돌로미티 석회암 봉우리, 초원과 트레킹 길.
+
+**내레이션**
+
+없음
+
+**사용 도구 / 목적**
+
+ImageGen: 사용자 제공 돌로미티 사진을 바탕으로 실사 기준 키프레임 생성.
+
+**[이미지 생성] 실제 입력 프롬프트 원문**
+
+Create one standalone vertical 9:16 start/end keyframe for a cinematic travel advertisement, a HYPERREALISTIC real-world outdoor documentary photograph, not an illustration. Use the two provided Italian Dolomites reference photos for geographic character: Seceda-style sharp jagged pale gray limestone pinnacles, sloping natural green alpine meadow, a narrow clearly marked hiking footpath bending from bottom foreground toward the central ridge, broad deep valley in distance, believable blue sky with very subtle clouds. Composition must look like a real professional full-frame landscape photograph taken in summer at late-afternoon natural sunlight, natural muted grass greens, detailed geological strata, no excessive saturation or CGI. Vertical frame designed from scratch, peak centered slightly above middle, horizon and high peak stay visible, foreground green trail leads into the scene. No people, no typography, no logos, no watermark, no borders, no frame, no collage. Vertical 9:16. This is the realistic landscape keyframe that subsequent images will preserve exactly.
+
+**출력 결과 요약**
+
+자연광, 석회암 봉우리, 초원과 굽은 트레킹 길. 실제 장소 사진이 아닌 AI 생성 풍경.
+
+**생성 결과 파일명**
+
+scene02_landscape_v01.png (941×1672)
+
+**소재 출처**
+
+기존 최신 PDF의 생성 기록. 사용자 레퍼런스 2장.
+
+## [씬 3]
+
+**1. 씬 번호**
+
+3
+
+**2. 씬 길이**
+
+4.5–6.5초 (2초)
+
+**3. 목표 메시지**
+
+직접 걷는 경험
+
+**4. 화면 구성**
+
+동일 가상 인물 뒷모습, 올리브 배낭, 표시된 트레킹 길, 자연스러운 바람과 풀.
+
+**5. 내레이션**
+
+이제, 풍경을 걷다. (카피 후보, 실제 음성 여부 미정)
+
+**6. 사용 도구**
+
+ChatGPT·ImageGen(실제 사용 기록), Runway·Sound(예정)
+
+**7. 사용 목적**
+
+ChatGPT: 메시지 설계. ImageGen: 동일 인물과 배경. Runway: 걷기 동작. Sound: 발걸음과 자연음.
+
+**8. [이미지 생성] 실제 입력 프롬프트 원문**
+
+Generate a single ultra-photorealistic vertical 9:16 outdoor documentary photograph. Edit the first reference (the realistic Dolomites landscape) to add the EXACT same fictional woman from the gallery image, seen entirely from behind, with the same short dark bob haircut, olive green windbreaker, charcoal trekking trousers and brown boots, now with a small functional muted olive hiking backpack. She is walking away naturally on the clearly marked dirt trail in the near-middle foreground, one foot lifted in a natural step, centered at about 72% down the vertical frame, her full height about 22% of image height. Preserve the EXACT mountains, horizon, trail geometry, limestone texture, daylight and colors of the first reference, no changing landscape or camera direction. She should look small compared with the dramatic mountains. Authentic documentary photo, natural anatomy and physics, restrained grading, wind lightly moves grass, no dramatic fantasy effects. No text, no logos, no watermark. Same vertical 9:16 composition.
+
+**[영상 생성] 입력 프롬프트 초안**
+
+Follow the hiker from behind with steady camera, natural walking gait and subtle wind moving grass, realistic scale and movement, maintain character and terrain.
+
+**[오디오 생성] 공통 프롬프트 구간**
+
+4.5–6.5초: 자연스러운 발걸음과 절제된 사운드. 전체 원문은 ‘오디오·통합 설계’ 참조.
+
+**9. 실제 출력 결과 요약**
+
+실사 산맥을 유지하면서 동일한 복장의 인물 및 배낭 추가.
+
+**10. 실제 생성 결과 파일명/링크**
+
+scene03_hiker_v01.png (941×1671)
+
+**예정 파일명(영상·오디오)**
+
+scene03_video_v01.mp4 / audio_mix_v01.wav (공통)
+
+**소재 출처**
+
+ImageGen 생성 기록: 기존 최신 PDF. 사용자 제공 돌로미티 사진을 레퍼런스로 사용. PNG 원본은 기존 별도 제공 ZIP(산_영상생성_키프레임.zip), 현재 GitHub 폴더에 미포함.
+
+**실제 영상 입력 프롬프트 및 생성 결과/파일명**
+
+　
+
+**실제 오디오 결과/파일명**
+
+　
+
+## [씬 4]
+
+**1. 씬 번호**
+
+4
+
+**2. 씬 길이**
+
+6.5–10.0초 (3.5초)
+
+**3. 목표 메시지**
+
+브랜드와 여정의 기억
+
+**4. 화면 구성**
+
+산맥 풀백과 작은 트레커. 화면 중앙 여백에 여백 / 걷는 것이 여행이 되는 순간. / 트레킹·백패킹·등산 코스 추천.
+
+**5. 내레이션**
+
+없음(기획).
+
+**6. 사용 도구**
+
+ChatGPT·ImageGen(실제 사용 기록), Runway·Sound·FFmpeg(예정)
+
+**7. 사용 목적**
+
+ChatGPT: 엔딩 카피. ImageGen: 타이포 여백을 둔 광활한 풍경. Runway: 풀백/상승 모션. Sound: 마무리 음향. FFmpeg: 자막·컷·레벨 정리.
+
+**8. [이미지 생성] 실제 입력 프롬프트 원문**
+
+Create an ultra-realistic wide aerial documentary photograph as a final keyframe for the same vertical 9:16 Dolomites advertisement. Imagine the camera has smoothly pulled back and risen from the reference photograph, revealing the SAME rock pinnacle group and distinctive grassy ridge, broader surrounding mountain valleys and the winding marked path. The same short-haired female hiker in olive jacket, charcoal trousers and muted olive backpack is now a tiny but recognizable figure walking along the lower-third path, natural relative scale. Retain realistic late-afternoon sun direction, natural muted greens, exact limestone character and atmospheric depth. Spacious unobstructed blue sky in upper third for the later brand overlay; do not render any text yourself. Professional high-end outdoor documentary aerial photography, no CGI, no composited fantasy, no overdramatic grading. No logos, letters, border or watermark. Vertical 9:16.
+
+**[영상 생성] 입력 프롬프트 초안**
+
+Slow pullback and slight rise revealing the immense mountain landscape, preserve realistic terrain and hiker movement, no sudden jump or distortion.
+
+**[오디오 생성] 공통 프롬프트 구간**
+
+6.5–10초: 절제된 고조와 깨끗한 끝맺음. 전체 원문은 ‘오디오·통합 설계’ 참조.
+
+**9. 실제 출력 결과 요약**
+
+카메라가 멀어진 듯한 풍경, 작은 트레커와 하늘의 타이포그래피 여백 확보.
+
+**10. 실제 생성 결과 파일명/링크**
+
+scene04_wide_v01.png (941×1670)
+
+**예정 파일명(영상·오디오)**
+
+scene04_video_v01.mp4 / audio_mix_v01.wav (공통)
+
+**소재 출처**
+
+ImageGen 생성 기록: 기존 최신 PDF. 사용자 제공 돌로미티 사진을 레퍼런스로 사용. PNG 원본은 기존 별도 제공 ZIP(산_영상생성_키프레임.zip), 현재 GitHub 폴더에 미포함.
+
+**실제 영상 입력 프롬프트 및 생성 결과/파일명**
+
+　
+
+**실제 오디오 결과/파일명**
+
+　
+
+## 오디오·통합 설계
+
+**[오디오 생성] 공통 입력 프롬프트 초안**
+
+Original 10-second soundscape, quiet gallery room tone and gentle footsteps at 0-2s, transition to alpine breeze at 2s, realistic footfalls and subtle cinematic instrumental texture at 4.5s, restrained uplifting swell at 6.5s, clean ending at 10s; no existing music.
+
+**텍스트 생성 기록**
+
+ChatGPT로 기존 기획과 광고 문구를 구성했다. 실제 확인 가능한 사용자 수정 지시: “영상은 9:16으로 세로로 길게 만들어줘”, “씬2에서 부터 수묵화에서 하이퍼리얼리즘 현실 풍경으로 바꿔줘”. 이전 전체 텍스트 프롬프트는 확인 가능한 범위만 기록한다.
+
+**편집 기준**
+
+컷 자르기·이어 붙이기, 상하/좌우 크롭 및 비율 정렬, 흑백→자연색 톤 보정, 자막과 오디오 길이·레벨 조정만 실시. 새로운 영상 소재는 영상 생성 도구에서 제작한다.
+
+**검수 기준**
+
+산 능선과 인물 일관성, 씬 2 전환 0.5초 내 완료, 이후 수묵 질감 없음, 가독성 높은 브랜드 노출 3.5초, 청각 요소 및 화면 동기화, 비율 9:16, 짧은 변 720px 이상, 재생시간 5–10초.
+
+**파일명 규칙**
+
+sceneNN_image_vNN.png / sceneNN_video_vNN.mp4 (NN=두 자리 씬 번호 및 버전 번호). 시작·종료 프레임은 _start / _end로 구분. 공통 오디오 audio_mix_vNN.wav. 재생성할 때마다 버전 증가, 실제 채택 파일명은 씬에 기록. 실제 이미지 파일명은 sceneNN_역할_vNN.png (gallery, ink, landscape, hiker, wide).
+
+**최종 목표 규격**
+
+광고_여백.mp4 / 10초 / 1080×1920 / 30fps. 실제 결과는 아래 검증란에서 기록한다.
+
+## 도구 목록 및 이용 조건
+
+**텍스트 | ChatGPT (실제 기획 사용)**
+
+강점: 카피·장면 구조·프롬프트 설계. 한계: 출력 사실성·사용자 의도 확인 필요.
+
+**이미지 | ImageGen (실제 사용 기록)**
+
+강점: 수묵화와 하이퍼리얼리즘 스틸 생성. 한계: 프레임 간 인물·능선 및 문자 일관성 검수 필요.
+
+**영상 | Runway (예정)**
+
+강점: 이미지 기반 카메라 모션과 전환. 한계: 구도·인물 변형과 시간 제어 오차, 크레딧 소모.
+
+**오디오 | Sound (예정)**
+
+강점: 원본 자연음과 효과음 생성. 한계: 시각 컷과 정확한 음향 타이밍을 편집에서 맞춰야 함.
+
+**편집 | FFmpeg (예정)**
+
+강점: 규격·길이·자막·오디오 레벨의 재현 가능한 통합. 한계: 수작업 시각 편집보다 명령어 기반 조정 필요. 생성 도구로 집계하지 않음.
+
+**공식 조건 확인 | 2026-12-30**
+
+Runway 무료 플랜은 최초 125크레딧(비갱신), 생성 동영상에 워터마크가 적용되고 접근 모델이 제한된다. Runway는 생성물의 상업적 사용을 허용한다고 명시한다. 예: Gen-4.5의 5초는 60크레딧이므로 계정에서 접근 가능한 모델과 잔여량 확인 후 생성 횟수를 정한다. OpenAI 이용약관은 법이 허용하는 범위에서 출력물 소유권을 사용자에게 부여한다. 실제 사용 플랜 및 Sound 개별 조건은 생성 전 재확인한다.
+
+**공식 출처**
+
+https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details
+https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work
+https://help.runwayml.com/hc/en-us/articles/18927776141715-Usage-rights
+https://openai.com/ko-KR/policies/terms-of-use/
+
+**실제 계정 잔여 크레딧 / 대기열 / 사용 모델**
+
+　
+
+**실제 편집 환경 / 무료 출력 제약·해상도 / 워터마크 확인**
+
+　
+
+**실제 Sound 개별 이용 조건 및 광고 공개 매체 표시 조건**
+
+　
+
+## 프롬프트 수정 및 비교 기록
+
+**기획 수정 사례(실제 생성 비교 아님)**
+
+수묵화에서 서서히 색이 채워지는 방식 대신 씬 2부터 현실 풍경을 보여주기로 했다. 사용자의 하이퍼리얼리즘 요청을 반영하여 영상 프롬프트에 첫 0.5초 이내 완전 전환, 동일 산 능선/원근 유지, 이후 종이·먹·초현실 효과 배제를 추가했다.
+
+**수정 전 실제 실행 프롬프트 원문(씬 번호 포함)**
+
+　
+
+**수정 전 출력 파일명/링크 및 결과의 문제점**
+
+　
+
+**수정 후 실제 실행 프롬프트 원문**
+
+　
+
+**수정 후 결과 파일명/링크 및 결과 요약**
+
+　
+
+**변경 이유 및 채택 여부**
+
+　
+
+**선택 평가 기준**
+
+산 능선·인물 일관성, 전환 타이밍, 현실 질감, 톤 일치, 생성시간·소모 크레딧을 동일 기준으로 비교한다. 실제 생성 결과를 확인한 뒤 어느 도구/버전을 선택했는지 기록한다.
+
+**동일 프롬프트 다른 도구 비교(선택 보너스) | 실행 도구 및 결과**
+
+　
+
+## [작업 기록] 기존 기획 및 이미지 생성
+
+**기획 작업 1**
+
+일반 여행에서 트레킹·백패킹·등산 코스 추천으로 서비스 범위를 조정했다.
+
+**기획 작업 2**
+
+기존 서비스는 온점 포함 산.으로 기획하였고, 2026-12-30 사용자 요청에 따라 새 명칭 여백으로 변경했다.
+
+**기획 작업 3**
+
+사용자가 제공한 돌로미티 사진을 참조해 미술관 수묵화에서 현실 산맥으로 이어지는 스토리라인을 구성했다.
+
+**기획 작업 4**
+
+사용자 요청에 따라 화면 비율을 가로형에서 9:16으로 바꿨다.
+
+**기획 작업 5**
+
+씬 2부터 하이퍼리얼리즘을 유지하도록 프롬프트 초안을 수정했다.
+
+**기획 작업 6**
+
+기획 내용을 기존 초안 PDF로 정리했다.
+
+**기존 이미지 작업 1**
+
+ImageGen에서 돌로미티 실사 기준 이미지 생성.
+
+**기존 이미지 작업 2**
+
+동일 실사 기준 이미지로 수묵화 생성.
+
+**기존 이미지 작업 3**
+
+수묵화를 레퍼런스로 미술관 이미지 생성.
+
+**기존 이미지 작업 4**
+
+실사 및 관람객 이미지를 참고해 트레킹 인물 생성.
+
+**기존 이미지 작업 5**
+
+트레킹 이미지로 광각 키프레임 생성.
+
+**기존 이미지 작업 6**
+
+PNG 5장 해상도와 파일명을 기존 보고서에 기록.
+
+## [작업 기록] 보고서 보완 및 최종 검증
+
+**보완 작업 7 | 2026-12-30**
+
+최신 깃허브 README와 PDF를 확인하고 기존 이미지 생성 5장, 원문 프롬프트 및 결과를 유지하면서 씬 필드와 계획/실제 증빙을 분리했다.
+
+**보완 작업 8 | 2026-12-30**
+
+Runway 공식 무료 플랜·크레딧·사용권 안내 및 OpenAI 약관을 확인했다.
+
+**보완 작업 9 | 2026-12-30**
+
+실제 생성·수정·편집 작업 기록과 최종 MP4의 검증란을 추가했다.
+
+**추가 실제 생성 작업 기록(일시·작업 1건씩)**
+
+　
+
+**실제 프롬프트 수정 작업 기록**
+
+　
+
+**실제 오디오 작업 기록**
+
+　
+
+**실제 편집 작업 기록**
+
+　
+
+**최종 영상 파일명 / 실제 길이 / 해상도 / FPS / 용량**
+
+　
+
+**최종 확인: 청각 요소·마지막 브랜드 노출 구간·출처 및 상업 이용·금지 소재 미사용**
+
+　
+
+## 필수 요구사항 자체 점검
+
+**1. 서비스 정체성과 기획**
+
+기획 완료: 브랜드명, 소개, 톤앤매너, 고객, USP, 인지 목표 및 메시지.
+
+**2. 스토리보드 문서화**
+
+씬별 10개 필드, 기승전결, 이미지 입력 원문·결과·파일명 기록 완료. 영상·오디오 실제 결과와 파일명은 미기입.
+
+**3. 멀티모달 생성**
+
+텍스트 기획 및 이미지 5장 생성 기록 확인. 영상·오디오의 실제 생성 및 출처 확인 미완료.
+
+**4. 프롬프트 기록과 수정**
+
+이미지 실제 프롬프트, 영상·오디오 프롬프트 초안 등 3개 카테고리 기록. 실제 수정 전후 결과 비교 미완료.
+
+**5. 영상 통합과 규격**
+
+9:16, 10초, 브랜드 3.5초 노출 설계. 실제 MP4 및 청각/시각 요소 검증 미완료.
+
+**6. 도구 목록과 작업 기록**
+
+도구 목록, 역할, 파일명 규칙, 기획 기록과 공식 조건 조사 완료. 실제 작업 및 파일 출처 기록 미완료.
+
+**제출 파일 상태**
+
+스토리보드_여백_기획초안.pdf: 이미지 생성 단계. 스토리보드_여백.pdf: 실제 결과 반영 후 확정. 광고_여백.mp4: 저장소에서 확인되지 않음.
+
+**제출 전 확인**
+
+최종 파일명에 스토리보드 및 광고 포함. 영상은 MP4 5–10초, 짧은 변 720px 이상. GitHub 업로드 파일 크기 확인. 실제 결과가 없는 필드는 임의 작성하지 않는다.
 
 ## 산출물
 
-| 파일 | 내용 |
-| --- | --- |
-| [스토리보드_산_기획초안.pdf](스토리보드_산_기획초안.pdf) | 기획 및 실제 이미지 생성 기록 (9쪽) |
-| 스토리보드_산.pdf | |
-| 광고_산.mp4 | |
-
-## 이미지 생성 기록
-
-실제 생성한 PNG 원본 5장은 `산_영상생성_키프레임.zip`으로 별도 제공했습니다. 상세 생성 프롬프트 원문은 PDF에 있습니다.
-
-| 순서 | 파일 | 해상도 |
-| --- | --- | --- |
-| 1 | scene01_gallery_v01.png | 941×1672 |
-| 2 | scene02_ink_v01.png | 941×1672 |
-| 3 | scene02_landscape_v01.png | 941×1672 |
-| 4 | scene03_hiker_v01.png | 941×1671 |
-| 5 | scene04_wide_v01.png | 941×1670 |
-
-## 스토리라인
-
-| 시간 | 장면 |
-| --- | --- |
-| 0~2초 | 미술관의 흑백 수묵화 |
-| 2~4.5초 | 수묵화에서 실사 돌로미티로 전환 |
-| 4.5~6.5초 | 관람객이 실제 트레킹 코스를 걷는 모습 |
-| 6.5~10초 | 광활한 산맥과 브랜드명 산. |
-
-## 평가 체크리스트
-
-- [x] 서비스 정체성 및 스토리라인
-- [x] 이미지 생성 및 프롬프트 원문·결과 기록
-- [x] 규격 및 파일명 설계
-- [ ] 영상 생성 및 프롬프트 기록
-- [ ] 오디오 생성 및 프롬프트 기록
-- [ ] 프롬프트 수정 전후 결과 비교
-- [ ] 최종 MP4 통합·검증
-- [ ] 최종 제출물 확정
-
-| 검증 항목 | 결과 |
-| --- | --- |
-| 영상 생성 도구 | |
-| 오디오 생성 도구 | |
-| 수정 전후 결과 | |
-| 영상 재생시간 | |
-| 영상 해상도 | |
-| 음향 및 브랜드 노출 | |
+- [스토리보드_여백_기획초안.pdf](스토리보드_여백_기획초안.pdf) — 본 보고서의 PDF 버전 (제작 중)
+- 스토리보드_여백.pdf — 최종 생성 결과 반영 후 확정
+- 광고_여백.mp4 — 미확인
